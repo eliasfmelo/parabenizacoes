@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Para: Mari 💌</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Quicksand:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="scene">
+    <div class="envelope-wrapper" id="envelopeWrapper">
+      <div class="envelope" id="envelope" role="button" tabindex="0" aria-label="Abrir carta de Elias para Mari">
+        <!-- Parte interna/traseira do envelope -->
+        <div class="envelope-back"></div>
+
+        <!-- Folha da carta dentro do envelope -->
+        <article class="letter" id="letter" aria-hidden="true">
+          <div class="letter-content">
+            <header class="letter-header">
+              <span class="letter-tag">Fim do Ensino Médio 🎓</span>
+              <h1>Parabéns, Mari!</h1>
+            </header>
+
+            <div class="letter-body">
+              <p>
+                Você conseguiu! Chegar até aqui não foi só sobre provas, trabalhos e dias cansativos — foi sobre cada risada nos momentos simples, cada desafio que você superou e a pessoa incrível que você se tornou ao longo desse caminho.
+              </p>
+              <p>
+                Agora começa uma fase totalmente nova da sua vida, cheia de portas abertas, descobertas e sonhos esperando para acontecer. Que nunca te falte coragem para ir atrás do que faz seu coração brilhar, leveza para lidar com os dias difíceis e motivos de sobra para sorrir.
+              </p>
+              <p>
+                Dá muito orgulho ver você encerrando esse ciclo. Aproveita muito essa conquista, porque ela é toda sua. Torço demais por você, hoje e sempre!
+              </p>
+            </div>
+
+            <footer class="letter-footer">
+              <p class="signature">Com carinho,<br><span>Elias</span></p>
+              <button type="button" class="close-btn" id="closeBtn">Fechar carta</button>
+            </footer>
+          </div>
+        </article>
+
+        <!-- Abas laterais e inferior (frente do envelope) -->
+        <div class="envelope-left"></div>
+        <div class="envelope-right"></div>
+        <div class="envelope-bottom"></div>
+
+        <!-- Informações centrais na frente do envelope -->
+        <div class="envelope-label" id="envelopeLabel">
+          <p><strong>De:</strong> Elias</p>
+          <p><strong>Para:</strong> Mari</p>
+        </div>
+
+        <!-- Aba superior que abre em 3D -->
+        <div class="envelope-flap" id="envelopeFlap">
+          <button type="button" class="wax-seal" id="waxSeal" aria-label="Abrir selo da carta">
+            <span class="seal-heart" aria-hidden="true">♥</span>
+          </button>
+        </div>
+      </div>
+
+      <p class="hint" id="hint">Toque no selo para abrir a carta</p>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

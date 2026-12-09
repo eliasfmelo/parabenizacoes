@@ -1,6 +1,6 @@
-# Cartinha Digital para Mari 💌
+# Cartinha Digital para Maria Clara 💌
 
-Uma cartinha digital interativa feita com **HTML, CSS e JavaScript** para parabenizar a Mari pela conclusão do ensino médio e desejar tudo de bom nessa nova fase da vida.
+Uma cartinha digital interativa feita com **HTML, CSS e JavaScript** para parabenizar a Maria Clara pela conclusão do ensino médio e desejar tudo de bom nessa nova fase da vida.
 
 🔗 **Repositório:** https://github.com/eliasfmelo/parabenizacoes
 
@@ -9,7 +9,7 @@ Uma cartinha digital interativa feita com **HTML, CSS e JavaScript** para parabe
 ## O que ela faz
 
 - Começa com um **minijogo**: uma menina anda pelo jardim (toque na tela ou setas/WASD) e colhe 7 flores enfileiradas para montar um buquê 💐. Cada flor revela uma mensagem especial; ao completar o buquê, a carta aparece (há também o botão *Pular jogo*).
-- Exibe um envelope rosa centralizado com **De: Elias** e **Para: Mari** e um selo interativo em formato de coração.
+- Exibe um envelope rosa centralizado com **De: Elias** e **Para: Maria Clara** e um selo interativo em formato de coração.
 - Ao clicar no selo (ou no envelope), a aba superior abre com uma animação 3D suave e a folha da carta desliza para fora, revelando a mensagem.
 - Possui um botão **Fechar carta** para dobrar o envelope novamente.
 - Acessível: o envelope pode ser aberto pelo teclado (`Enter` ou `Espaço`) e usa atributos ARIA.

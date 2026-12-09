@@ -10,7 +10,18 @@
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <main class="scene">
+  <section class="game" id="game" aria-label="Minijogo: colha as flores">
+    <h2 class="game-title">Colha as flores do seu buquê 🌸</h2>
+    <p class="game-sub">Toque no chão (ou use as setas) para a menina andar até as flores.</p>
+    <div class="slots" id="slots" aria-live="polite"></div>
+    <div class="game-stage">
+      <canvas id="gameCanvas" aria-label="Menina colhendo flores no jardim"></canvas>
+      <div class="game-msg" id="gameMsg"><span>💐</span><p>Buquê pronto!</p></div>
+    </div>
+    <button type="button" class="skip-btn" id="skipBtn">Pular jogo</button>
+  </section>
+
+  <main class="scene is-hidden">
     <div class="envelope-wrapper" id="envelopeWrapper">
       <div class="envelope" id="envelope" role="button" tabindex="0" aria-label="Abrir carta de Elias para Mari">
         <!-- Parte interna/traseira do envelope -->

@@ -16,6 +16,11 @@
     <div class="slots" id="slots" aria-live="polite"></div>
     <div class="game-stage">
       <canvas id="gameCanvas" aria-label="Menina colhendo flores no jardim"></canvas>
+      <div class="flower-card" id="flowerCard" role="dialog" aria-live="polite">
+        <small id="flowerNum"></small>
+        <p id="flowerText"></p>
+        <button type="button" id="flowerNext">Continuar</button>
+      </div>
       <div class="game-msg" id="gameMsg"><span>💐</span><p>Buquê pronto!</p></div>
     </div>
     <button type="button" class="skip-btn" id="skipBtn">Pular jogo</button>

@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Para: Mari 💌</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Quicksand:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css?v=2">
+</head>
+<body>
+  <section class="game" id="game" aria-label="Minijogo: colha as flores">
+    <h2 class="game-title">Colha as flores do seu buquê 🌸</h2>
+    <p class="game-sub">Toque no chão (ou use as setas) para a menina andar até as flores.</p>
+    <div class="slots" id="slots" aria-live="polite"></div>
+    <div class="game-stage">
+      <canvas id="gameCanvas" aria-label="Menina colhendo flores no jardim"></canvas>
+      <div class="flower-card" id="flowerCard" role="dialog" aria-live="polite">
+        <small id="flowerNum"></small>
+        <p id="flowerText"></p>
+        <button type="button" id="flowerNext">Continuar</button>
+      </div>
+      <div class="game-msg" id="gameMsg"><span>💐</span><p>Buquê pronto!</p></div>
+    </div>
+    <button type="button" class="skip-btn" id="skipBtn">Pular jogo</button>
+  </section>
+
+  <main class="scene is-hidden">
+    <div class="envelope-wrapper" id="envelopeWrapper">
+      <div class="envelope" id="envelope" role="button" tabindex="0" aria-label="Abrir carta de Elias para Mari">
+        <!-- Parte interna/traseira do envelope -->
+        <div class="envelope-back"></div>
+
+        <!-- Folha da carta dentro do envelope -->
+        <article class="letter" id="letter" aria-hidden="true">
+          <div class="letter-content">
+            <header class="letter-header">
+              <span class="letter-tag">Fim do Ensino Médio 🎓</span>
+              <h1>Parabéns, Mari!</h1>
+            </header>
+
+            <div class="letter-body">
+              <p>
+                Finalmente chegou o grande dia! Terminar o ensino médio é mais do que fechar uma etapa na escola — é celebrar cada esforço, cada amizade verdadeira, cada risada inesperada e tudo o que você aprendeu sobre si mesma nesse caminho.
+              </p>
+              <p>
+                Daqui para frente, um mundo inteiro de possibilidades se abre diante de você. Desejo que essa nova fase seja leve, cheia de conquistas bonitas, sonhos realizados e pessoas que somem coisas boas na sua vida.
+              </p>
+              <p>
+                Tenho muita admiração pela sua força e pelo seu jeito único de iluminar os lugares por onde passa. Aproveite muito esse momento especial — você merece tudo de melhor!
+              </p>
+            </div>
+
+            <footer class="letter-footer">
+              <p class="signature">Com carinho,<br><span>Elias</span></p>
+              <button type="button" class="close-btn" id="closeBtn">Fechar carta</button>
+            </footer>
+          </div>
+        </article>
+
+        <!-- Abas laterais e inferior (frente do envelope) -->
+        <div class="envelope-left"></div>
+        <div class="envelope-right"></div>
+        <div class="envelope-bottom"></div>
+
+        <!-- Informações centrais na frente do envelope -->
+        <div class="envelope-label" id="envelopeLabel">
+          <p><strong>De:</strong> Elias</p>
+          <p><strong>Para:</strong> Mari</p>
+        </div>
+
+        <!-- Aba superior que abre em 3D -->
+        <div class="envelope-flap" id="envelopeFlap">
+          <button type="button" class="wax-seal" id="waxSeal" aria-label="Abrir selo da carta">
+            <span class="seal-heart" aria-hidden="true">♥</span>
+          </button>
+        </div>
+      </div>
+
+      <p class="hint" id="hint">Toque no selo para abrir a carta</p>
+    </div>
+  </main>
+
+  <script src="script.js?v=2"></script>
+</body>
+</html>
